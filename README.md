@@ -2,6 +2,12 @@
 
 Tiny Windows tray app that locks the keyboard and touchpad/mouse. Toggle with **Ctrl+Shift+F11**; a minimal overlay shows the current mode.
 
+## Download
+
+Grab **LaptopLocker.exe** from the [latest release](https://github.com/rungsimuns/laptop-locker/releases/latest) and run it — no install needed (Windows 10/11, uses the built-in .NET Framework 4.x).
+
+The exe isn't code-signed, so Windows SmartScreen may warn on first launch: click **More info → Run anyway**.
+
 ## Build
 
 ```

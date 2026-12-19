@@ -9,6 +9,13 @@ using System.Runtime.InteropServices;
 using System.Threading;
 using System.Windows.Forms;
 using Microsoft.Win32;
+using System.Reflection;
+
+[assembly: AssemblyTitle("Laptop Locker")]
+[assembly: AssemblyProduct("Laptop Locker")]
+[assembly: AssemblyDescription("Lock keyboard and touchpad, toggle with Ctrl+Shift+F11")]
+[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyFileVersion("1.0.0.0")]
 
 static class Program
 {

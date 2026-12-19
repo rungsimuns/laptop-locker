@@ -26,3 +26,7 @@ Uses the C# compiler bundled with .NET Framework 4.x — no SDK required. Produc
 - Uses low-level keyboard/mouse hooks, so external mice are locked too.
 - Ctrl+Alt+Del can't be blocked — use it with Task Manager as an emergency exit.
 - Input to elevated (admin) windows isn't blocked unless the app itself runs as admin.
+
+## License
+
+[MIT](LICENSE)
